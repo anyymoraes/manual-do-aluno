@@ -6,3 +6,5 @@ Também fala sobre convivência e respeito: você tem direito a estudar em um am
 professores e os espaços da escola. Como muitos cursos envolvem atividades práticas, o cuidado com equipamentos e o uso correto dos itens de segurança são pontos essenciais.
 No fundo, o manual não traz apenas regras — ele reforça valores como compromisso, responsabilidade e ética, preparando você não só para concluir o curso, 
 mas para entrar no mercado de trabalho com postura e profissionalismo.
+
+<img src="senai.jpg" alt="Girl in a jacket" width="500" height="600">
